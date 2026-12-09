@@ -1,0 +1,22 @@
+Flight test summary: 20261209_001100_mode_test
+modes flown (armed)  QHOVER > QLOITER > QHOVER > FBWA > RTL > AUTO > QRTL
+                     > QHOVER
+armed time           1346 s
+distance             13491 m
+altitude             min 0.0, max 101.7 m above home
+max groundspeed      25.0 m/s
+max airspeed         27.6 m/s
+mean throttle        64 %
+max |roll| |pitch|   55.5 / 30.9 deg
+charge used          8354 mAh   (SITL battery model, not calibrated)
+energy used          101.10 Wh   (SITL battery model, not calibrated)
+
+Research metrics (armed samples)
+roll error RMS       5.91 deg   (actual - commanded)
+pitch error RMS      7.75 deg
+yaw-rate error RMS   0.772 deg/s
+lift motors at max   0.0 % of VTOL time   (any motor within 20 us of PWM max)
+lift motor spread    247 us mean   (highest minus lowest motor)
+hover motor output   0.661 of PWM range   (VTOL, |climb| < 0.3 m/s, groundspeed < 3 m/s)
+min voltage          11.97 V
+max current          45.0 A
